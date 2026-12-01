@@ -12,4 +12,3 @@ x-scheme-handler/slack=slack.desktop
 
 [Added Associations]
 x-scheme-handler/cfauth=curseforge.desktop;
-x-scheme-handler/slack=slack.desktop;
