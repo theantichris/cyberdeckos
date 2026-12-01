@@ -35,6 +35,7 @@ packages:
     - openai-codex
     - otf-monaspace
     - pyright
+    - qflipper
     - rofi
     - ruff
     - superfile
