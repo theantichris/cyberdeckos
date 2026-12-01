@@ -25,6 +25,7 @@ packages:
     - hyprpolkitagent
     - kitty
     - lua-language-server
+    - mako
     - markdown-oxide
     - newsboat
     - ollama
