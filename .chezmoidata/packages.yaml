@@ -6,6 +6,7 @@ packages:
     - bitwarden-cli
     - bluetui
     - brave-origin-bin
+    - brightnessctl
     - cachyos-gaming-applications
     - cachyos-gaming-meta
     - chatgpt-desktop-bin
