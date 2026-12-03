@@ -21,6 +21,7 @@ packages:
     - glow
     - go
     - gopls
+    - grimblast-git
     - hugo
     - hyprland
     - hyprpolkitagent
