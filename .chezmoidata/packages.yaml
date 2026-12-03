@@ -39,6 +39,7 @@ packages:
     - qflipper
     - rofi
     - ruff
+    - signal-desktop
     - superfile
     - tealdeer
     - tombi
