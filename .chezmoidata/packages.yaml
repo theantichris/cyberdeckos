@@ -54,6 +54,7 @@ packages:
     - curseforge
     - fish-lsp
     - golazo
+    - google-chrome
     - matcha-client-bin
     - mitos-editor-bin
     - linecast
