@@ -57,6 +57,7 @@ packages:
     - google-chrome
     - matcha-client-bin
     - mitos-editor-bin
+    - numr
     - linecast
     - linux-legion
     - slack-desktop
