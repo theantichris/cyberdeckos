@@ -7,7 +7,7 @@ bash "$script_dir/display-refresh.sh" || exit 1
 gdbus monitor --system --dest org.freedesktop.UPower.PowerProfiles --object-path /org/freedesktop/UPower/PowerProfiles |
   while IFS= read -r line; do
     case "$line" in *PropertiesChanged*ActiveProfile*)
-        bash "$script_dir/display-refresh.sh"
+        bash "$script_dir/display-refresh.sh" --notify
         ;;
     esac
   done

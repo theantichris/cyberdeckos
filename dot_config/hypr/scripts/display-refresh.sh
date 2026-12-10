@@ -21,4 +21,8 @@ script_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd) || exit 1
 
 hyprctl eval "hl.monitor({output = 'eDP-1', mode = '3840x2400@${refresh}', position = '0x0', scale = 2, bitdepth = 10, cm = 'hdr'})" || exit 1
 
-bash "$script_dir/display-brightness.sh" "$brightness_action"
+bash "$script_dir/display-brightness.sh" "$brightness_action" || exit 1
+
+if [[ "${1:-}" == "--notify" ]]; then
+  notify-send "Power profile" "$profile // ${refresh} Hz"
+fi
