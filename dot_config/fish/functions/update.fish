@@ -1,5 +1,5 @@
 function update
-    sudo pacman -Syu; or return
+    cachy-update
 
     if command -q shelly
         shelly; or return
